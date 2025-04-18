@@ -1,0 +1,2 @@
+1. I was introduced to github as a collaborative environment for teams to work on projects.
+2. Many of the functionalities of github are new to me, but as i continue to learn, i will understand them in sha Allah
